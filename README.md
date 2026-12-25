@@ -9,6 +9,10 @@ El addon de la hermandad **El Tártaro**, hecho para llop y los suyos, con la mi
 
 Está pensado para los miembros de El Tártaro.
 
+<p align="center">
+  <img src="captura.png" alt="El Tártaro Suite en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### El Umbral y las Almas
