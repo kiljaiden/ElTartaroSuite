@@ -1,0 +1,60 @@
+## Interface: 30300
+## Title: |cffc9a15aEl|r |cffe2672fTártaro|r Suite
+## Notes: Suite de hermandad de El Tártaro: óbolos, convocatorias, botín (consejo, subasta, SoftReserve, tirada), Cerbero, Titanes, Estigia, legendarios, Purgatorio, Forja, Erario y más.
+## Notes-esES: Suite de hermandad de El Tártaro: óbolos, convocatorias, botín (consejo, subasta, SoftReserve, tirada), Cerbero, Titanes, Estigia, legendarios, Purgatorio, Forja, Erario y más.
+## Notes-esMX: Suite de hermandad de El Tártaro: óbolos, convocatorias, botín (consejo, subasta, SoftReserve, tirada), Cerbero, Titanes, Estigia, legendarios, Purgatorio, Forja, Erario y más.
+## Author: Hecho para llop y la hermandad El Tártaro
+## Version: 1.0.1
+## SavedVariables: ElTartaroDB
+## X-Category: Guild
+
+# Librerías
+embeds.xml
+
+# Textos
+Locales\esES.lua
+
+# Núcleo
+Core\Init.lua
+Core\Util.lua
+Core\Permissions.lua
+Core\Ledger.lua
+Core\Comm.lua
+Core\Sync.lua
+Core\RosterCache.lua
+Core\Reducers.lua
+Core\Register.lua
+
+# Datos
+Data\Raids.lua
+Core\Encounters.lua
+
+# Interfaz
+UI\Theme.lua
+UI\Widgets.lua
+UI\Dialogs.lua
+UI\Toast.lua
+UI\Kit.lua
+UI\MainFrame.lua
+
+# Módulos
+Modules\CalendarLogic.lua
+Modules\Obolos.lua
+Modules\Cadenas.lua
+Modules\Jueces.lua
+Modules\JuecesUI.lua
+Modules\Cerbero.lua
+Modules\Titanes.lua
+Modules\Estigia.lua
+Modules\Purgatorio.lua
+Modules\Forja.lua
+Modules\Erario.lua
+Modules\Legends\LegendsLogic.lua
+Modules\Legends\LegendReducer.lua
+Modules\Legends\Legends.lua
+Modules\Eliseos.lua
+Modules\Suplicios.lua
+Modules\RaidComp\RaidCompLogic.lua
+Modules\RaidComp\RaidComp.lua
+Modules\Umbral.lua
+Modules\Trono.lua
